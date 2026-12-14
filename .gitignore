@@ -1,0 +1,12 @@
+# Jangan pernah mengunggah kredensial Wi-Fi dan token perangkat asli!
+**/secrets.h
+
+# File sementara sistem operasi & editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.bak
+.vscode/
+build/
